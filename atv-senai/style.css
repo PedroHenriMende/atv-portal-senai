@@ -1,0 +1,88 @@
+/* ================= Configurações Gerais ================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ================= Cabeçalho com Logo ================= */
+header {
+    background-color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 5px solid #E3000F; /* Linha vermelha SENAI */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+header img {
+    max-width: 250px;
+    margin-bottom: 20px;
+}
+
+header a {
+    background-color: #E3000F;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+header a:hover {
+    background-color: #b3000b;
+}
+
+/* ================= Conteúdo Principal ================= */
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #E3000F;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 5px;
+    font-size: 20px;
+}
+
+/* ================= Multimídia ================= */
+video, audio, iframe {
+    width: 100%;
+    border-radius: 5px;
+    margin-top: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ================= Rodapé ================= */
+footer {
+    background-color: #333333;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+}
+
+address {
+    font-style: normal;
+    font-size: 14px;
+    line-height: 1.8;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Intenção - SENAI</title>
+    <link rel="stylesheet" href="styleMatricula.css">
+</head>
+<body>
+
+    <header class="header-matricula">
+        <a href="index.html">← Voltar para a Home</a>
+        <h1>Formulário de Intenção</h1>
+    </header>
+
+    <main>
+        <section>
+            <form action="#" method="POST">
+                
+                <div>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div>
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div>
+                    <label for="curso">Curso:</label>
+                    <select id="curso" name="curso">
+                        <option value="mecanica">Mecânica</option>
+                        <option value="ti">TI</option>
+                        <option value="eletrica">Elétrica</option>
+                    </select>
+                </div>
+
+                <div>
+                    <p style="font-weight: bold; margin-bottom: 5px;">Turno:</p>
+                    
+                    <input type="radio" id="turno_manha" name="turno" value="manha">
+                    <label for="turno_manha">Manhã</label>
+                    
+                    <br>
+                    
+                    <input type="radio" id="turno_tarde" name="turno" value="tarde">
+                    <label for="turno_tarde">Tarde</label>
+                    
+                    <br>
+                    
+                    <input type="radio" id="turno_noite" name="turno" value="noite">
+                    <label for="turno_noite">Noite</label>
+                </div>
+
+                <button type="submit">Enviar Intenção</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <address>
+            Rua Capitão Salomão, 1813 | CEP: 14085-430 - Ribeirão Preto - SP<br>
+            Fone / Fax: (16) 3632-6900
+        </address>
+    </footer>
+
+</body>
+</html>
